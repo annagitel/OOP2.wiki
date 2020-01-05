@@ -3,8 +3,7 @@ For some methods and functions in the project ,a helper classes are used. This c
 2. Range - Calculates x and y ranges. used to set the range in the GUI frame and the ratios between the objects. 
 3. StdDraw - The main GUI library. This library is based on a GUI library writen by Princeton students and used as an extention to Java's JFrame. We added some changes to this library to match the project: 
 * ststic variables of type DGraph and Graph_Algo
-`public static DGraph gui_graph = new DGraph();`
-`public static Graph_Algo gui_algo = new Graph_Algo();
+```public static DGraph gui_graph = new DGraph();   public static Graph_Algo gui_algo = new Graph_Algo();```
 * Extended the menu bar & action listener 
 * Added functions for node & edge draw 
 * Added functions for each algorithm draw 
